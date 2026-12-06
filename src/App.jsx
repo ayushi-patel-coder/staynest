@@ -3,6 +3,8 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import FeaturedPGs from "./components/FeaturedPGs";
 import HowItWorks from "./components/HowItWorks";
+import WhyChooseUs from "./components/WhyChooseUs";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -11,6 +13,8 @@ function App() {
       <Hero />
       <FeaturedPGs />
       <HowItWorks />
+      <WhyChooseUs/>
+      <Footer/>
     </>
   );
 }
